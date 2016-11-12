@@ -12,5 +12,6 @@ The bot has been created using the Microsoft Bot Framework in Node.js and has be
 ##Prerequisites
 Microsoft Visual Studio
 [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
+
 Microsoft Bot Framework SDK and emulator
 [https://docs.botframework.com/en-us/downloads/](https://docs.botframework.com/en-us/downloads/)
