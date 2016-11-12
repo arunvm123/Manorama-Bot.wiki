@@ -10,8 +10,8 @@ The bot was created as a part of Manorama media hackathon, to provide a media so
 The bot has been created using the Microsoft Bot Framework in Node.js and has been deployed in Microsoft Azure cloud services.The bot uses LUIS, a natural language processing tool to add an effective way of adding language understanding to applications.
 
 ##Prerequisites
-Microsoft Visual Studio
+Microsoft Visual Studio:
 [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
 
-Microsoft Bot Framework SDK and emulator
+Microsoft Bot Framework SDK and emulator:
 [https://docs.botframework.com/en-us/downloads/](https://docs.botframework.com/en-us/downloads/)
